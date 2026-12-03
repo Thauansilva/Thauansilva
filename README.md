@@ -1,10 +1,19 @@
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
- Sou Thauan Vinicius Silva,  tenho 25 anos e moro em São Paulo - SP. Atualmente curso Análise e Desenvolvimento de Sistemas e Sou apaixonado por tecnologia ! 
-
-- 🔭  Atualmente sou  Técnico de manutenção d equipmentos
-- 🌱 estudando analise e desenvolvimento de sistemas
--  📫 E-mail para contato : thauan.vsilva07@gmail.com
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+hello,+my+name+is+Thauan+Silva+Welcome+to+profile!+" alt="Typing SVG">
+Estudante de Análise e Desenvolvimento de Sistemas, tenho 25 anos e moro em São Paulo - SP. Atualmente trabalho como Técnico de manutenção de equipmentos, Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia na qual  Sou apaixonado. Gosto de me desafiar a aprender e aplicar novos conhecimentos para criar soluções inovadoras.
 <div> 
+</div>
+<b></b>
+<b></b>
+
+- 🌱 Estudando analise e desenvolvimento de sistemas
+- ❤️‍🔥🏀Apaixonado por basquete
+- 👨🏾‍🏫 Arbitro de basquete nas horas vagas 
+-  📫 E-mail para contato : thauan.vsilva07@gmail.com
+
+    <p></p>
+  <p></p>
+<div> 
+
   <!-- <a href="" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>-->
   <a href = "mailto:thauan.vsilva07@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="in/thauan-vinicius-silva-878829226" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
@@ -13,35 +22,7 @@
   </a>
 </div>
 
-
-<h3 align="left">My Stats</h3>
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-stats-extended.vercel.app/api?username=Thauansilva&show_icons=true&include_all_commits=true&theme=transparent"
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-stats-extended.vercel.app/api/top-langs?username=Thauansilva&langs_count=6&hide_values=true&theme=transparent"
-  />
-
-</p>
-
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/paulopontodev/paulopontodev/output/github-contribution-grid-snake.svg">
-</picture>
-</div>
-
-  <div style="display: inline_block"><br>
+ <div style="display: inline_block" align="center"><br>
   <img align="center" alt="tv-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="tv-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="tv-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
@@ -53,17 +34,34 @@
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 </div>
 
-<!--
-**Thauansilva/Thauansilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h3 align="left">My Stats</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=Thauansilva&langs_count=6&hide_values=true&theme=transparent"
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-stats-extended.vercel.app/api?username=Thauansilva&show_icons=true&include_all_commits=true&theme=transparent" 
+  />
+
+</p>
+
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thauansilva/Thauansilva/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thauansilva/Thauansilva/output/github-contribution-grid-snake.svg">
+  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Thauansilva/Thauansilva/output/github-contribution-grid-snake.svg">
+</picture>
+</div>
+
+ 
+
